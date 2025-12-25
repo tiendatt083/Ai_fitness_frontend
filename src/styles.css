@@ -1,0 +1,438 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top left, #1d4ed8 0, #020617 45%, #020617 100%);
+  color: #0f172a;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* App shell */
+
+.layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 24px 40px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #e5e7eb;
+}
+
+.nav strong {
+  letter-spacing: 0.04em;
+  font-size: 18px;
+}
+
+.nav a {
+  margin-left: 16px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #e5e7eb;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.nav a:hover {
+  background: rgba(15, 23, 42, 0.7);
+  color: #f9fafb;
+  transform: translateY(-1px);
+}
+
+/* Cards & layout */
+
+.card {
+  background: rgba(248, 250, 252, 0.98);
+  padding: 22px 22px 20px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.28);
+  margin-bottom: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  backdrop-filter: blur(20px);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.row>* {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Buttons */
+
+button {
+  background: linear-gradient(135deg, #2563eb, #22c55e);
+  color: #f9fafb;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 35px rgba(30, 64, 175, 0.5);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 8px 20px rgba(30, 64, 175, 0.45);
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Inputs */
+
+input,
+select {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5f5;
+  background: #f9fafb;
+  font-size: 14px;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.5);
+  background: #ffffff;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+/* Pills & lists */
+
+.pill {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.08);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.list {
+  list-style: none;
+  padding-left: 0;
+  margin: 8px 0 0;
+}
+
+.list li {
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* Auth pages helper */
+
+.auth-page .card {
+  max-width: 520px;
+  margin: 40px auto;
+}
+
+/* Metrics grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.metric-card {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(34, 197, 94, 0.1));
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  text-align: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.metric-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.metric-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Body comment */
+.body-comment {
+  margin-top: 24px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(147, 51, 234, 0.1));
+  border-radius: 12px;
+  border-left: 4px solid #3b82f6;
+}
+
+.body-comment h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+.body-comment p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+/* Improved form layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+form .row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+form button {
+  margin-top: 8px;
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+}
+
+/* Workout and meal plan improvements */
+.card h3 {
+  color: #1e293b;
+  font-size: 18px;
+  border-bottom: 2px solid rgba(37, 99, 235, 0.2);
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+/* Workout plan styles */
+.workout-days {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.workout-day {
+  padding: 16px;
+  background: rgba(37, 99, 235, 0.05);
+  border-radius: 12px;
+  border-left: 3px solid #2563eb;
+}
+
+.workout-day-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.workout-day-header strong {
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.exercise-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exercise-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+}
+
+.exercise-name {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.exercise-details {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Meal plan styles */
+.meal-days {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.meal-day {
+  padding: 16px;
+  background: rgba(34, 197, 94, 0.05);
+  border-radius: 12px;
+  border-left: 3px solid #22c55e;
+}
+
+.meal-day-title {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.meals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.meal-item {
+  padding: 14px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.meal-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.meal-name {
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.meal-macros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.macro {
+  font-size: 12px;
+  padding: 4px 8px;
+  background: rgba(34, 197, 94, 0.1);
+  border-radius: 6px;
+  color: #15803d;
+  font-weight: 600;
+}
+
+.meal-recipe {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    padding: 16px 14px 30px;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .nav > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav a {
+    margin-left: 0;
+  }
+
+  .auth-page .card {
+    margin-top: 24px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .metric-card {
+    padding: 12px;
+  }
+
+  .metric-value {
+    font-size: 18px;
+  }
+
+  form .row {
+    grid-template-columns: 1fr;
+  }
+
+  .exercise-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .meal-macros {
+    gap: 6px;
+  }
+}
